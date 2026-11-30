@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pak Dairy — Privacy Policy</title>
+  <style>
+    :root {
+      --primary: #133e87;
+      --primary-dark: #0c2a5c;
+      --primary-soft: #eaf1fb;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+      --warn-bg: #fffbeb;
+      --warn-border: #f59e0b;
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #dbe3ef;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Naskh Arabic", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, #1d5bb8 100%);
+      color: #fff;
+      padding: 28px 16px 38px;
+      border-bottom-left-radius: 26px;
+      border-bottom-right-radius: 26px;
+      box-shadow: 0 6px 24px rgba(19, 62, 135, 0.22);
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .brand-badge {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.14);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      gap: 6px;
+      background: rgba(255,255,255,0.15);
+      padding: 4px;
+      border-radius: 999px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: #fff;
+      color: var(--primary);
+    }
+    header h1 {
+      margin: 6px 0 8px;
+      font-size: clamp(22px, 4vw, 32px);
+      line-height: 1.25;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 15px;
+    }
+    main {
+      margin-top: -18px;
+      padding-bottom: 48px;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 720px) {
+      .meta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 440px) {
+      .meta-grid { grid-template-columns: 1fr; }
+    }
+    .meta-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+    .meta-label {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+    .meta-value {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      word-break: break-word;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    @media (max-width: 680px) {
+      .card { padding: 16px; }
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    h3 {
+      margin: 14px 0 6px;
+      font-size: 15px;
+      color: var(--text);
+    }
+    p { margin: 0 0 10px; color: var(--muted); }
+    ul, ol { margin: 6px 0 10px; padding-inline-start: 22px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    li strong { color: var(--text); }
+    .highlight-box {
+      background: var(--primary-soft);
+      border: 1px solid #bfdbfe;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 14px;
+      color: var(--primary-dark);
+      margin-top: 10px;
+    }
+    .notice-box {
+      background: var(--accent-soft);
+      border: 1px solid #99f6e4;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 14px;
+      color: #134e4a;
+      margin-top: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: start;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: #f8fafc; color: var(--primary-dark); font-weight: 700; }
+    @media (max-width: 600px) {
+      table, thead, tbody, th, td, tr { display: block; }
+      thead { display: none; }
+      tr {
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        margin-bottom: 10px;
+        padding: 8px 10px;
+        background: #fafcff;
+      }
+      td { border-bottom: 0; padding: 4px 2px; }
+    }
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .toc a {
+      display: inline-block;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary-dark);
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .toc a:hover {
+      background: #dbeafe;
+    }
+    a { color: var(--primary); font-weight: 600; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: var(--primary-dark);
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      padding: 8px 16px 32px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <div class="brand-badge">
+          <span>Pak Dairy</span>
+          <span>•</span>
+          <span>com.pakdairy.newapp</span>
+        </div>
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" id="langEnBtn" class="lang-btn active">English</button>
+          <button type="button" id="langUrBtn" class="lang-btn">اردو</button>
+        </div>
+      </div>
+      <h1 data-en="Privacy Policy — Pak Dairy" data-ur="پرائیویسی پالیسی — پاک ڈیری">
+        Privacy Policy — Pak Dairy
+      </h1>
+      <p data-en="Effective Date: November 30, 2026 • Transparent explanation of how Pak Dairy collects, uses, stores, and protects your account and dairy business data."
+         data-ur="تاریخِ نفاذ: 30 نومبر 2026 • پاک ڈیری ایپ آپ کے اکاؤنٹ اور ڈیری کاروباری ڈیٹا کو کیسے جمع، استعمال، محفوظ اور حذف کرتی ہے۔">
+        Effective Date: November 30, 2026 • Transparent explanation of how Pak Dairy collects, uses, stores, and protects your account and dairy business data.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="meta-grid">
+      <div class="meta-item">
+        <span class="meta-label" data-en="Application" data-ur="ایپ کا نام">Application</span>
+        <span class="meta-value">Pak Dairy</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label" data-en="Package ID" data-ur="پیکیج آئی ڈی">Package ID</span>
+        <span class="meta-value">com.pakdairy.newapp</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label" data-en="Effective Date" data-ur="تاریخِ نفاذ">Effective Date</span>
+        <span class="meta-value" data-en="November 30, 2026" data-ur="30 نومبر 2026">November 30, 2026</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label" data-en="Support Contact" data-ur="سپورٹ ای میل">Support Contact</span>
+        <span class="meta-value"><a href="mailto:mustafajoiya121@gmail.com">mustafajoiya121@gmail.com</a></span>
+      </div>
+    </div>
+
+    <!-- Quick Navigation -->
+    <section class="card">
+      <p data-en="This Privacy Policy describes how Pak Dairy handles information when you use the Pak Dairy Android mobile application and its companion web pages (such as Account Deletion)."
+         data-ur="یہ پرائیویسی پالیسی وضاحت کرتی ہے کہ جب آپ پاک ڈیری اینڈرائیڈ موبائل ایپ اور اس سے منسلک ویب صفحات (مثلاً اکاؤنٹ حذف کرنے کا صفحہ) استعمال کرتے ہیں تو آپ کے ڈیٹا کو کس طرح سنبھالا جاتا ہے۔">
+        This Privacy Policy describes how Pak Dairy handles information when you use the Pak Dairy Android mobile application and its companion web pages (such as Account Deletion).
+      </p>
+      <div class="toc">
+        <a href="#collect" data-en="1. Information Collected" data-ur="1. جمع کردہ معلومات">1. Information Collected</a>
+        <a href="#use" data-en="2. How We Use Data" data-ur="2. ڈیٹا کا استعمال">2. How We Use Data</a>
+        <a href="#services" data-en="3. Firebase &amp; Google Services" data-ur="3. فائربیس اور گوگل سروسز">3. Firebase &amp; Google Services</a>
+        <a href="#security" data-en="4. Security &amp; Retention" data-ur="4. سیکیورٹی اور مدت">4. Security &amp; Retention</a>
+        <a href="#sharing" data-en="5. Third-Party Sharing" data-ur="5. فریقِ ثالث شیئرنگ">5. Third-Party Sharing</a>
+        <a href="#deletion" data-en="6. Account &amp; Data Deletion" data-ur="6. اکاؤنٹ اور ڈیٹا حذف کرنا">6. Account &amp; Data Deletion</a>
+        <a href="#rights" data-en="7. Your Privacy Rights" data-ur="7. صارف کے حقوق">7. Your Privacy Rights</a>
+        <a href="#children" data-en="8. Children's Privacy" data-ur="8. بچوں کی پرائیویسی">8. Children's Privacy</a>
+        <a href="#contact" data-en="9. Contact &amp; Updates" data-ur="9. رابطہ اور اپ ڈیٹس">9. Contact &amp; Updates</a>
+      </div>
+    </section>
+
+    <!-- 1. Information Collected -->
+    <section class="card" id="collect">
+      <h2><span class="sec-num">1</span> <span data-en="Information We Collect" data-ur="ہم کون سی معلومات جمع کرتے ہیں">Information We Collect</span></h2>
+      <p data-en="Pak Dairy collects only the account credentials and dairy business records that you or your authorized dairy workspace members enter to run your dairy operations:"
+         data-ur="پاک ڈیری صرف وہی اکاؤنٹ اور ڈیری کاروباری معلومات جمع کرتی ہے جو آپ یا آپ کا مجاز ڈیری عملہ روزمرہ ڈیری حساب کتاب چلانے کے لیے درج کرتا ہے:">
+        Pak Dairy collects only the account credentials and dairy business records that you or your authorized dairy workspace members enter to run your dairy operations:
+      </p>
+      <ul>
+        <li data-en="User Name &amp; Account Information: Your display name, email address, unique Firebase User ID (UID), workspace role (Owner, Manager, Employee, or Customer), Staff ID/name, and Dairy Business Profile details (dairy name, business phone, and business address)."
+            data-ur="صارف کا نام اور اکاؤنٹ کی معلومات: آپ کا نام، ای میل پتہ، فائربیس یوزر آئی ڈی (UID)، ورک اسپیس رول (مالک، مینیجر، ملازم یا کسٹمر)، اسٹاف آئی ڈی اور ڈیری پروفائل کی تفصیلات (ڈیری کا نام، کاروباری فون اور پتہ)۔">
+          <strong>User Name &amp; Account Information:</strong> Your display name, email address, unique Firebase User ID (<code>UID</code>), workspace role (Owner, Manager, Employee, or Customer), Staff ID/name, and Dairy Business Profile details (dairy name, business phone, and business address).
+        </li>
+        <li data-en="Google Sign-In &amp; Email/Password Authentication Information: Sign-in credentials and identity tokens provided when signing in with Google or Email/Password, staff access credentials (stored as salted/SHA-256 hashed Staff Access Codes bound to staff Gmail addresses), and optional on-device App Lock PIN hashes and biometric lock preference."
+            data-ur="گوگل سائن اِن اور ای میل/پاس ورڈ کی معلومات: گوگل یا ای میل/پاس ورڈ کے ذریعے لاگ اِن کرنے کی تصدیقی معلومات، اسٹاف ایکسیس کوڈز (جو محفوظ SHA-256 ہیش کی صورت میں محفوظ ہوتے ہیں) اور فون پر موجود App Lock PIN ہیش و بائیو میٹرک ترجیح۔">
+          <strong>Google Sign-In &amp; Email/Password Authentication Information:</strong> Sign-in credentials and identity tokens provided when signing in with Google or Email/Password, staff access credentials (stored as SHA-256 hashed Staff Access Codes bound to staff Gmail addresses), and optional on-device App Lock PIN hashes and biometric lock preference.
+        </li>
+        <li data-en="Farmer Details: Farmer names, father names, mobile/phone numbers, village/chak and address details, opening balances, cow/buffalo/regular milk purchase rates, slip notification preferences (WhatsApp/SMS), and notes."
+            data-ur="فارمر کی تفصیلات: فارمرز کے نام، ولدیت (والد کا نام)، موبائل نمبر، گاؤں/چک اور پتہ، ابتدائی بیلنس، گائے/بھینس یا عمومی دودھ کے ریٹ، سلپ کی ترجیحات اور نوٹس۔">
+          <strong>Farmer Details:</strong> Farmer names, father names, mobile/phone numbers, village/chak and address details, opening balances, cow/buffalo/regular milk purchase rates, slip notification preferences (WhatsApp/SMS), and notes.
+        </li>
+        <li data-en="Customer Information: Customer names, father names, mobile numbers, village/address details, milk sale rates, opening balances, account notes, and customer login email addresses."
+            data-ur="کسٹمر کی معلومات: کسٹمرز کے نام، ولدیت، موبائل نمبر، گاؤں/پتہ، دودھ فروخت کے ریٹ، ابتدائی بیلنس، نوٹس اور کسٹمر لاگ اِن ای میل پتے۔">
+          <strong>Customer Information:</strong> Customer names, father names, mobile numbers, village/address details, milk sale rates, opening balances, account notes, and customer login email addresses.
+        </li>
+        <li data-en="Milk Purchase &amp; Sales Records: Daily milk purchase and sale entries (including cash vs. credit sale indicators, entry dates in Pakistan Standard Time, and entry remarks)."
+            data-ur="دودھ کی خریداری اور فروخت کا ریکارڈ: روزانہ دودھ کی خرید و فروخت کی انٹریاں (بشمول نقد یا ادھار فروخت، تاریخ اور ریمارکس)۔">
+          <strong>Milk Purchase &amp; Sales Records:</strong> Daily milk purchase and sale entries (including cash vs. credit sale indicators, entry dates in Pakistan Standard Time, and entry remarks).
+        </li>
+        <li data-en="Morning &amp; Evening Milk Quantities &amp; Rates: Morning and Evening session milk quantities in liters, milk type (Regular, Buffalo, Cow, or Combined), separate buffalo/cow liters and per-liter rates, and calculated totals."
+            data-ur="صبح اور شام کے دودھ کی مقدار اور ریٹ: صبح و شام کے سیشن کی مقدار (لیٹر میں)، دودھ کی قسم (گائے، بھینس یا عمومی)، الگ الگ ریٹ اور کل رقم۔">
+          <strong>Morning &amp; Evening Milk Quantities &amp; Rates:</strong> Morning and Evening session milk quantities in liters, milk type (Regular, Buffalo, Cow, or Combined), separate buffalo/cow liters and per-liter rates, and calculated totals.
+        </li>
+        <li data-en="Payments, Advances, Balances &amp; Transactions: Cash, Bank, Easypaisa, and JazzCash payments and receipts, farmer advances, advance/Wanda/Khal/product deductions, remaining payable/receivable balances, and immutable activity audit logs (including action type, actor name/role, and device model name)."
+            data-ur="ادائیگیاں، ایڈوانس، بیلنس اور لین دین: نقد، بینک، ایزی پیسہ اور جیز کیش ادائیگیاں و وصولیاں، فارمر ایڈوانس، ونڈہ/کھل/پروڈکٹ کٹوتیاں، بقایا بیلنس اور آڈٹ لاگز (کارروائی کرنے والے کا نام/رول اور ڈیوائس ماڈل)۔">
+          <strong>Payments, Advances, Balances &amp; Transactions:</strong> Cash, Bank, Easypaisa, and JazzCash payments and receipts, farmer advances, advance/Wanda/Khal/product deductions, remaining payable/receivable balances, and immutable activity audit logs (including action type, actor name/role, and device model name).
+        </li>
+        <li data-en="Products, Khil/Vanda Records &amp; Expenses: Product catalog items (Wanda, Khal, Feed, Other), purchase/sale rates, stock quantities, credit and cash product sales, and dairy operating expenses (title, category, amount, date, and notes)."
+            data-ur="پروڈکٹس، کھل/ونڈہ اور اخراجات کا ریکارڈ: پروڈکٹ کی فہرست (ونڈہ، کھل، فیڈ وغیرہ)، خرید و فروخت کے ریٹ، اسٹاک، ادھار و نقد فروخت اور ڈیری کے اخراجات۔">
+          <strong>Products, Khil/Vanda Records &amp; Expenses:</strong> Product catalog items (Wanda, Khal, Feed, Other), purchase/sale rates, stock quantities, credit and cash product sales, and dairy operating expenses (title, category, amount, date, and notes).
+        </li>
+        <li data-en="Business Notes &amp; Account Records: Party notes, transaction remarks, Recycle Bin soft-deleted items metadata, workspace invite codes, and staff permission settings."
+            data-ur="کاروباری نوٹس اور اکاؤنٹ ریکارڈ: پارٹیز کے نوٹس، لین دین کی تفصیلات، ری سائیکل بن کا ڈیٹا، انوائٹ کوڈز اور اسٹاف اجازت نامے۔">
+          <strong>Business Notes &amp; Account Records:</strong> Party notes, transaction remarks, Recycle Bin soft-deleted items metadata, workspace invite codes, and staff permission settings.
+        </li>
+      </ul>
+    </section>
+
+    <!-- 2. How Information Is Used -->
+    <section class="card" id="use">
+      <h2><span class="sec-num">2</span> <span data-en="How Information Is Used" data-ur="معلومات کیسے استعمال کی جاتی ہیں">How Information Is Used</span></h2>
+      <p data-en="We use the collected information strictly to deliver and maintain the Pak Dairy application's core dairy management features:"
+         data-ur="جمع کی گئی معلومات صرف پاک ڈیری ایپ کی بنیادی ڈیری مینجمنٹ سہولیات فراہم کرنے کے لیے استعمال کی جاتی ہیں:">
+        We use the collected information strictly to deliver and maintain the Pak Dairy application's core dairy management features:
+      </p>
+      <ul>
+        <li data-en="Managing Dairy Business Operations: Recording daily attendance, morning/evening milk collections, sales, stock movements, and dairy expenses."
+            data-ur="ڈیری کاروباری امور چلانا: روزانہ حاضری، صبح و شام دودھ کا ریکارڈ، فروخت، اسٹاک اور اخراجات کا اندراج۔">
+          <strong>Managing Dairy Business Operations:</strong> Recording daily attendance, morning/evening milk collections, sales, stock movements, and dairy expenses.
+        </li>
+        <li data-en="Maintaining Farmer, Customer &amp; Staff Accounts: Organizing farmer and customer profiles, opening balances, and Owner-controlled staff permissions."
+            data-ur="فارمر، کسٹمر اور اسٹاف اکاؤنٹس کا انتظام: کھاتہ داروں کا ریکارڈ اور مالک کے مقرر کردہ اسٹاف اختیارات۔">
+          <strong>Maintaining Farmer, Customer &amp; Staff Accounts:</strong> Organizing farmer and customer profiles, opening balances, and Owner-controlled staff permissions.
+        </li>
+        <li data-en="Managing Milk Purchases &amp; Sales: Tracking regular, cow, and buffalo milk entries and generating per-entry or summary slips."
+            data-ur="دودھ کی خریداری اور فروخت کا انتظام: گائے، بھینس اور عمومی دودھ کا اندراج اور پرچیاں تیار کرنا۔">
+          <strong>Managing Milk Purchases &amp; Sales:</strong> Tracking regular, cow, and buffalo milk entries and generating per-entry or summary slips.
+        </li>
+        <li data-en="Calculating Payments, Balances &amp; Reports: Computing net payable/receivable amounts after advances, Wanda/Khal deductions, and cash payments, plus printable PDF bills and statements."
+            data-ur="ادائیگیوں، بیلنس اور رپورٹس کا حساب: ایڈوانس، ونڈہ/کھل کٹوتیوں اور نقد ادائیگیوں کے بعد خالص بقایا جات، بلز اور PDF اسٹیٹمنٹ بنانا۔">
+          <strong>Calculating Payments, Balances &amp; Reports:</strong> Computing net payable/receivable amounts after advances, Wanda/Khal deductions, and cash payments, plus printable PDF bills and statements.
+        </li>
+        <li data-en="Synchronizing &amp; Storing Business Data: Keeping records synced across authorized Owner/Staff devices, caching data locally for offline work, and maintaining audit logs and Recycle Bin recovery."
+            data-ur="کاروباری ڈیٹا محفوظ اور سنک کرنا: مجاز ڈیوائسز کے درمیان ڈیٹا کی ہم آہنگی، آف لائن کام کے لیے مقامی کیش، آڈٹ لاگز اور ری سائیکل بن بحالی۔">
+          <strong>Synchronizing &amp; Storing Business Data:</strong> Keeping records synced across authorized Owner/Staff devices, caching data locally for offline work, and maintaining audit logs and Recycle Bin recovery.
+        </li>
+      </ul>
+    </section>
+
+    <!-- 3. Firebase and Google Services -->
+    <section class="card" id="services">
+      <h2><span class="sec-num">3</span> <span data-en="Firebase &amp; Google Services Integrated in Pak Dairy" data-ur="ایپ میں شامل فائربیس اور گوگل سروسز">Firebase &amp; Google Services Integrated in Pak Dairy</span></h2>
+      <p data-en="Pak Dairy relies on Google Firebase infrastructure for authentication, database storage, and app integrity protection:"
+         data-ur="پاک ڈیری تصدیق، ڈیٹا بیس اسٹوریج اور ایپ کی حفاظت کے لیے گوگل فائربیس سروسز استعمال کرتی ہے:">
+        Pak Dairy relies on Google Firebase infrastructure for authentication, database storage, and app integrity protection:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th data-en="Service" data-ur="سروس">Service</th>
+            <th data-en="Purpose &amp; Data Handled" data-ur="مقصد اور ڈیٹا کی نوعیت">Purpose &amp; Data Handled</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Firebase Authentication</strong></td>
+            <td data-en="Manages user login, email verification, password reset emails, and identity verification for Google Sign-In and Email/Password accounts."
+                data-ur="گوگل سائن اِن اور ای میل/پاس ورڈ اکاؤنٹس کے لیے لاگ اِن، ای میل تصدیق، پاس ورڈ ری سیٹ اور شناخت کی تصدیق سنبھالتی ہے۔">
+              Manages user login, email verification, password reset emails, and identity verification for Google Sign-In and Email/Password accounts.
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Cloud Firestore</strong></td>
+            <td data-en="Stores account links, staff roster/role permissions, and dairy business collections (businesses, parties, milk_entries, advances, products, product_transactions, payments, expenses, audit_logs, invite_codes, and account_deletion_requests) in Firebase project pak-dairy-a2f89, with offline disk cache enabled for uninterrupted access."
+                data-ur="فائربیس پروجیکٹ pak-dairy-a2f89 میں اکاؤنٹ لنکس، اسٹاف اختیارات اور ڈیری کاروباری ریکارڈ محفوظ کرتی ہے، اور آف لائن کام جاری رکھنے کے لیے لوکل کیش فراہم کرتی ہے۔">
+              Stores account links, staff roster/role permissions, and dairy business collections (<code>businesses</code>, <code>parties</code>, <code>milk_entries</code>, <code>advances</code>, <code>products</code>, <code>product_transactions</code>, <code>payments</code>, <code>expenses</code>, <code>audit_logs</code>, <code>invite_codes</code>, and <code>account_deletion_requests</code>) in Firebase project <code>pak-dairy-a2f89</code>, with offline disk cache enabled for uninterrupted access.
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Google Identity Services &amp; Android Credential Manager</strong></td>
+            <td data-en="Provides native Google account selection, Google Sign-In ID token exchange, and re-authentication during sensitive actions like account deletion."
+                data-ur="اینڈرائیڈ پر محفوظ گوگل اکاؤنٹ لاگ اِن اور اکاؤنٹ حذف کرنے جیسے حساس عمل کے وقت دوبارہ تصدیق فراہم کرتی ہے۔">
+              Provides native Google account selection, Google Sign-In ID token exchange, and re-authentication during sensitive actions like account deletion.
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Firebase App Check &amp; Google reCAPTCHA</strong></td>
+            <td data-en="Verifies that Firestore and Firebase requests come from genuine builds of Pak Dairy using Google reCAPTCHA App Check tokens in release builds to prevent unauthorized API abuse."
+                data-ur="اس بات کی تصدیق کرتی ہے کہ سرور درخواستیں اصل پاک ڈیری ایپ سے آ رہی ہیں تاکہ غیر مجاز استعمال کو روکا جا سکے۔">
+              Verifies that Firestore and Firebase requests come from genuine builds of Pak Dairy using Google reCAPTCHA App Check tokens in release builds to prevent unauthorized API abuse.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="notice-box"
+           data-en="Device Permissions &amp; Non-Used Services: Pak Dairy only requests standard network permissions (INTERNET and ACCESS_NETWORK_STATE). It does NOT request access to Contacts, Camera, Storage/Media, Precise Location, or Call/SMS Logs. Features like WhatsApp/SMS slip sharing, PDF printing (Android PrintManager), and optional biometric unlock (Android BiometricPrompt) operate exclusively through standard Android system intents and OS-controlled dialogs. Pak Dairy contains NO third-party ad networks and does NOT run Firebase Analytics or Crashlytics tracking."
+           data-ur="ڈیوائس اجازت نامے اور عدم استعمال شدہ سروسز: پاک ڈیری صرف بنیادی انٹرنیٹ اجازتیں (INTERNET اور ACCESS_NETWORK_STATE) استعمال کرتی ہے اور کیمرہ، گیلری، کانٹیکٹس، لوکیشن یا ایس ایم ایس کی اجازت نہیں مانگتی۔ واٹس ایپ/ایس ایم ایس شیئرنگ، PDF پرنٹ اور بائیو میٹرک لاک اینڈرائیڈ کے معیاری سسٹم ڈائیلاگز سے کام کرتے ہیں۔ ایپ میں کوئی اشتہاری نیٹ ورک یا اینالیٹکس ٹریکنگ شامل نہیں ہے۔">
+        <strong>Device Permissions &amp; Non-Used Services:</strong> Pak Dairy only requests standard network permissions (<code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>). It does <strong>not</strong> request access to Contacts, Camera, Storage/Media, Location, or Call/SMS Logs. Features like WhatsApp/SMS slip sharing, PDF printing (Android PrintManager), and optional biometric unlock (Android BiometricPrompt) operate strictly through standard Android system intents and OS-controlled dialogs. Pak Dairy contains <strong>no</strong> third-party ad networks and does <strong>not</strong> use Firebase Analytics or Crashlytics tracking.
+      </div>
+    </section>
+
+    <!-- 4. Data Security & Retention -->
+    <section class="card" id="security">
+      <h2><span class="sec-num">4</span> <span data-en="Data Security &amp; Retention" data-ur="ڈیٹا کی سیکیورٹی اور محفوظ رکھنے کی مدت">Data Security &amp; Retention</span></h2>
+      <h3><span data-en="Security Controls" data-ur="سیکیورٹی اقدامات">Security Controls</span></h3>
+      <ul>
+        <li data-en="Encryption in Transit &amp; at Rest: All communication between the app and Google Firebase services uses HTTPS/TLS encryption, and cloud data is encrypted at rest by Google Cloud."
+            data-ur="انکرپشن: ایپ اور فائربیس سرورز کے درمیان تمام ڈیٹا HTTPS/TLS سے محفوظ رہتا ہے اور کلاؤڈ میں انکرپٹڈ حالت میں محفوظ ہوتا ہے۔">
+          <strong>Encryption in Transit &amp; at Rest:</strong> All communication between the app and Google Firebase services uses HTTPS/TLS encryption, and cloud data is encrypted at rest by Google Cloud.
+        </li>
+        <li data-en="Role-Based Access Rules: Cloud Firestore Security Rules enforce authenticated access, strict workspace isolation by businessId, and Owner vs. Manager/Employee/Customer permissions."
+            data-ur="رول کے مطابق سیکیورٹی: فائراسٹور سیکیورٹی رولز ہر ڈیری کے ڈیٹا کو الگ رکھتے ہیں اور صرف مجاز مالک یا عملے کو اجازت دیتے ہیں۔">
+          <strong>Role-Based Access Rules:</strong> Cloud Firestore Security Rules enforce authenticated access, strict workspace isolation by <code>businessId</code>, and Owner vs. Manager/Employee/Customer permissions.
+        </li>
+        <li data-en="On-Device Protection: Optional App Lock PINs are stored locally as salted SHA-256 hashes (never plaintext). Android cloud auto-backup and device transfer are disabled (allowBackup=false) and local Room SQLite &amp; DataStore files are explicitly excluded in backup rules."
+            data-ur="فون پر تحفظ: App Lock PIN سالٹڈ SHA-256 ہیش کی صورت میں محفوظ ہوتا ہے اور اینڈرائیڈ آٹو بیک اپ بند رکھا گیا ہے تاکہ حساس ڈیٹا بغیر اجازت منتقل نہ ہو۔">
+          <strong>On-Device Protection:</strong> Optional App Lock PINs are stored locally as salted SHA-256 hashes (never plaintext). Android cloud auto-backup and device transfer are disabled (<code>allowBackup="false"</code>) and local Room SQLite &amp; DataStore files are explicitly excluded in backup rules.
+        </li>
+      </ul>
+
+      <h3><span data-en="Data Retention" data-ur="ڈیٹا محفوظ رکھنے کی مدت">Data Retention</span></h3>
+      <ul>
+        <li data-en="Active Business Data: Retained while your dairy account remains active, or until records are permanently deleted by the Dairy Owner."
+            data-ur="فعال کاروباری ڈیٹا: جب تک آپ کا ڈیری اکاؤنٹ فعال ہے یا مالک ریکارڈ مستقل حذف نہ کر دے تب تک محفوظ رہتا ہے۔">
+          <strong>Active Business Data:</strong> Retained while your dairy account remains active, or until records are permanently deleted by the Dairy Owner.
+        </li>
+        <li data-en="Recycle Bin Records: Soft-deleted entries remain in the Recycle Bin until restored or permanently purged by an authorized user."
+            data-ur="ری سائیکل بن: حذف شدہ ریکارڈ اس وقت تک ری سائیکل بن میں رہتے ہیں جب تک بحال یا مستقل ختم نہ کیے جائیں۔">
+          <strong>Recycle Bin Records:</strong> Soft-deleted entries remain in the Recycle Bin until restored or permanently purged by an authorized user.
+        </li>
+        <li data-en="Post-Deletion Retention: When an account is deleted, login credentials and personal profile bindings are removed. Minimized audit logs may be retained up to 180 days (or the active dairy accounting lifecycle) for ledger integrity and fraud prevention, and verified deletion compliance records up to 90 days."
+            data-ur="حذف ہونے کے بعد: اکاؤنٹ حذف کرنے پر لاگ اِن اور ذاتی معلومات ختم کر دی جاتی ہیں۔ کھاتوں کی درستگی کے لیے محدود آڈٹ لاگز 180 دن تک اور تصدیقی درخواست کا ریکارڈ 90 دن تک محفوظ رہ سکتا ہے۔">
+          <strong>Post-Deletion Retention:</strong> When an account is deleted, login credentials and personal profile bindings are removed. Minimized audit logs may be retained up to <strong>180 days</strong> (or the active dairy accounting lifecycle) for ledger integrity and fraud prevention, and verified deletion compliance records up to <strong>90 days</strong>.
+        </li>
+      </ul>
+    </section>
+
+    <!-- 5. Third-Party Data Sharing -->
+    <section class="card" id="sharing">
+      <h2><span class="sec-num">5</span> <span data-en="Third-Party Data Sharing" data-ur="فریقِ ثالث کے ساتھ ڈیٹا شیئرنگ">Third-Party Data Sharing</span></h2>
+      <ul>
+        <li data-en="No Sale of Personal or Business Data: Pak Dairy never sells, rents, or trades your personal data, farmer lists, customer contacts, or financial records to third parties or advertisers."
+            data-ur="ڈیٹا کی فروخت نہیں: پاک ڈیری آپ کا ذاتی ڈیٹا، فارمر یا کسٹمر فہرستیں یا مالی ریکارڈ کسی اشتہاری کمپنی یا تیسرے فریق کو فروخت یا شیئر نہیں کرتی۔">
+          <strong>No Sale of Personal or Business Data:</strong> Pak Dairy never sells, rents, or trades your personal data, farmer lists, customer contacts, or financial records to third parties or advertisers.
+        </li>
+        <li data-en="Infrastructure Processors: Account and synced business data are processed by Google LLC (Firebase Authentication, Cloud Firestore, Firebase App Check) solely to provide cloud hosting, authentication, and sync functionality."
+            data-ur="کلاؤڈ سروس پروسیسرز: ڈیٹا صرف گوگل فائربیس کی کلاؤڈ سروسز کے ذریعے ایپ چلانے اور سنک کرنے کے لیے پروسیس ہوتا ہے۔">
+          <strong>Infrastructure Processors:</strong> Account and synced business data are processed by Google LLC (Firebase Authentication, Cloud Firestore, Firebase App Check) solely to provide cloud hosting, authentication, and sync functionality.
+        </li>
+        <li data-en="User-Initiated Slip &amp; Summary Sharing: Milk slips, payment receipts, or backup summaries are transmitted to WhatsApp, SMS, or system share targets ONLY when you explicitly tap a Share / WhatsApp / SMS / Print button inside the app."
+            data-ur="صارف کی مرضی سے شیئرنگ: دودھ کی پرچیاں، ادائیگی کی رسیدیں یا خلاصہ صرف اس وقت WhatsApp، SMS یا PDF کے ذریعے بھیجا جاتا ہے جب آپ خود شیئر بٹن دبائیں۔">
+          <strong>User-Initiated Slip &amp; Summary Sharing:</strong> Milk slips, payment receipts, or backup summaries are transmitted to WhatsApp, SMS, or system share targets <strong>only</strong> when you explicitly tap a Share / WhatsApp / SMS / Print button inside the app.
+        </li>
+        <li data-en="Legal Disclosures: We may disclose information only if required by applicable law, court order, or valid governmental request."
+            data-ur="قانونی تقاضے: صرف قابلِ اطلاق قانون یا عدالتی حکم کی صورت میں معلومات فراہم کی جا سکتی ہیں۔">
+          <strong>Legal Disclosures:</strong> We may disclose information only if required by applicable law, court order, or valid governmental request.
+        </li>
+      </ul>
+    </section>
+
+    <!-- 6. Account & Personal Data Deletion -->
+    <section class="card" id="deletion">
+      <h2><span class="sec-num">6</span> <span data-en="Account &amp; Personal Data Deletion Instructions" data-ur="اکاؤنٹ اور ذاتی ڈیٹا حذف کرنے کا طریقہ">Account &amp; Personal Data Deletion Instructions</span></h2>
+      <p data-en="You can delete your Pak Dairy account and personal data at any time using either method below:"
+         data-ur="آپ کسی بھی وقت نیچے دیے گئے دو طریقوں میں سے کسی ایک کے ذریعے اپنا پاک ڈیری اکاؤنٹ اور ذاتی ڈیٹا حذف کر سکتے ہیں:">
+        You can delete your Pak Dairy account and personal data at any time using either method below:
+      </p>
+      <ol>
+        <li data-en="Inside the Pak Dairy Android App (Immediate): Open Settings → Delete Account (or Delete Account on the Customer Account screen) → verify your identity using Google Re-Authentication or your password → confirm Delete Account."
+            data-ur="ایپ کے اندر سے (فوری): پاک ڈیری ایپ میں Settings کھولیں ← Delete Account پر کلک کریں ← گوگل یا پاس ورڈ سے تصدیق کریں ← اکاؤنٹ حذف کریں۔">
+          <strong>Inside the Pak Dairy Android App (Immediate):</strong> Open <strong>Settings → Delete Account</strong> (or <strong>Delete Account</strong> on the Customer Account screen) → verify your identity using Google Re-Authentication or your password → confirm <strong>Delete Account</strong>.
+        </li>
+        <li>
+          <strong data-en="Via Our Public Web Deletion Page (If App Is Uninstalled):" data-ur="ویب پیج کے ذریعے (اگر ایپ ان انسٹال ہو):">Via Our Public Web Deletion Page (If App Is Uninstalled):</strong>
+          <span data-en="Visit" data-ur="ویب پیج کھولیں:">Visit</span>
+          <a href="https://pak-dairy-a2f89.web.app/account-deletion">https://pak-dairy-a2f89.web.app/account-deletion</a>,
+          <span data-en="complete the request form, and verify account ownership via Google Sign-In, Email Verification Link, or Password."
+                data-ur="فارم پُر کریں اور گوگل سائن اِن، ای میل تصدیقی لنک یا پاس ورڈ سے تصدیق مکمل کریں۔">
+            complete the request form, and verify account ownership via Google Sign-In, Email Verification Link, or Password.
+          </span>
+        </li>
+      </ol>
+      <div class="highlight-box"
+           data-en="Role Impact: Deleting a Dairy Owner account permanently removes the owner's Firebase login, owned dairy workspace, and synced records. Deleting a Staff (Manager/Employee) or Customer account permanently deletes that user's login and personal membership/link while keeping the Dairy Owner's business ledgers intact."
+           data-ur="رول کے مطابق اثر: ڈیری مالک (Owner) کا اکاؤنٹ حذف کرنے پر مالک کا ورک اسپیس اور کلاؤڈ ریکارڈ حذف ہو جاتا ہے۔ اسٹاف یا کسٹمر کا اکاؤنٹ حذف کرنے پر صرف ان کا ذاتی لاگ اِن اور رسائی ختم ہوتی ہے جبکہ ڈیری مالک کے کھاتے محفوظ رہتے ہیں۔">
+        <strong>Role Impact:</strong> Deleting a <strong>Dairy Owner</strong> account permanently removes the owner's Firebase login, owned dairy workspace, and synced records. Deleting a <strong>Staff</strong> (Manager/Employee) or <strong>Customer</strong> account permanently deletes that user's login and personal membership/link while keeping the Dairy Owner's business ledgers intact.
+      </div>
+    </section>
+
+    <!-- 7. User Privacy Rights -->
+    <section class="card" id="rights">
+      <h2><span class="sec-num">7</span> <span data-en="Your Privacy Rights" data-ur="آپ کے پرائیویسی حقوق">Your Privacy Rights</span></h2>
+      <ul>
+        <li data-en="Access &amp; Review: View your dairy account profile, ledgers, statements, and audit history directly within Pak Dairy."
+            data-ur="رسائی اور جائزہ: ایپ کے اندر اپنا اکاؤنٹ، کھاتے، بل اور آڈٹ لاگ کسی بھی وقت دیکھیں۔">
+          <strong>Access &amp; Review:</strong> View your dairy account profile, ledgers, statements, and audit history directly within Pak Dairy.
+        </li>
+        <li data-en="Correction &amp; Update: Dairy Owners and authorized staff can edit dairy profiles, farmer/customer contact details, rates, and records at any time."
+            data-ur="تصحیح اور ترمیم: ڈیری مالک اور مجاز عملہ پروفائل، نمبرز، ریٹس اور انٹریز میں کسی بھی وقت درستگی کر سکتے ہیں۔">
+          <strong>Correction &amp; Update:</strong> Dairy Owners and authorized staff can edit dairy profiles, farmer/customer contact details, rates, and records at any time.
+        </li>
+        <li data-en="Export &amp; Portability: Export formatted business summaries and print/save PDF farmer &amp; customer bills using the in-app export and print options."
+            data-ur="ڈیٹا ایکسپورٹ: ایپ کے اندر موجود ایکسپورٹ اور PDF پرنٹ آپشنز کے ذریعے کاروباری خلاصہ اور بل محفوظ کریں۔">
+          <strong>Export &amp; Portability:</strong> Export formatted business summaries and print/save PDF farmer &amp; customer bills using the in-app export and print options.
+        </li>
+        <li data-en="Erasure &amp; Withdrawal: Request account and personal data deletion inside the app or via the web deletion page, or contact our support email for assistance."
+            data-ur="حذف کرنے کا حق: ایپ یا ویب پیج کے ذریعے اپنا اکاؤنٹ اور ذاتی ڈیٹا حذف کروائیں، یا سپورٹ ای میل پر رابطہ کریں۔">
+          <strong>Erasure &amp; Withdrawal:</strong> Request account and personal data deletion inside the app or via the web deletion page, or contact our support email for assistance.
+        </li>
+      </ul>
+    </section>
+
+    <!-- 8. Children's Privacy -->
+    <section class="card" id="children">
+      <h2><span class="sec-num">8</span> <span data-en="Children's Privacy" data-ur="بچوں کی پرائیویسی">Children's Privacy</span></h2>
+      <p>
+        <span data-en="Pak Dairy is a commercial dairy management and bookkeeping tool intended for business owners, staff, and adult customers. It is not directed at children under the age of 13 (or the minimum legal age in your jurisdiction), and we do not knowingly collect personal information from children. If you believe a child has submitted personal data through the app, please contact us at"
+              data-ur="پاک ڈیری ایک کاروباری ڈیری مینجمنٹ ایپ ہے جو بالغ کاروباری مالکان، عملے اور کسٹمرز کے لیے بنائی گئی ہے۔ یہ 13 سال سے کم عمر بچوں کے لیے نہیں ہے اور ہم جان بوجھ کر بچوں کا ذاتی ڈیٹا جمع نہیں کرتے۔ اگر کسی بچے کا ڈیٹا غلطی سے درج ہو گیا ہو تو براہِ کرم ہم سے رابطہ کریں:">
+          Pak Dairy is a commercial dairy management and bookkeeping tool intended for business owners, staff, and adult customers. It is not directed at children under the age of 13 (or the minimum legal age in your jurisdiction), and we do not knowingly collect personal information from children. If you believe a child has submitted personal data through the app, please contact us at
+        </span>
+        <a href="mailto:mustafajoiya121@gmail.com">mustafajoiya121@gmail.com</a>
+        <span data-en="so we can promptly delete it." data-ur="تاکہ اسے فوری حذف کیا جا سکے۔">so we can promptly delete it.</span>
+      </p>
+    </section>
+
+    <!-- 9. Contact & Policy Updates -->
+    <section class="card" id="contact">
+      <h2><span class="sec-num">9</span> <span data-en="Contact Information &amp; Policy Updates" data-ur="رابطہ کی معلومات اور پالیسی میں تبدیلیاں">Contact Information &amp; Policy Updates</span></h2>
+      <p data-en="We may update this Privacy Policy from time to time to reflect app improvements, security updates, or regulatory changes. Any updates will be published on this page and inside the Pak Dairy app with an updated Effective Date."
+         data-ur="ایپ کی بہتری، سیکیورٹی یا قانونی تقاضوں کے مطابق ہم وقتاً فوقتاً اس پرائیویسی پالیسی کو اپ ڈیٹ کر سکتے ہیں۔ نئی تبدیلیاں نئی تاریخِ نفاذ کے ساتھ اس صفحے اور ایپ کے اندر شائع کی جائیں گی۔">
+        We may update this Privacy Policy from time to time to reflect app improvements, security updates, or regulatory changes. Any updates will be published on this page and inside the Pak Dairy app with an updated Effective Date.
+      </p>
+      <ul>
+        <li><strong data-en="App Name:" data-ur="ایپ کا نام:">App Name:</strong> Pak Dairy (<code>com.pakdairy.newapp</code>)</li>
+        <li><strong data-en="Effective Date:" data-ur="تاریخِ نفاذ:">Effective Date:</strong> <span data-en="November 30, 2026" data-ur="30 نومبر 2026">November 30, 2026</span></li>
+        <li><strong data-en="Support &amp; Privacy Email:" data-ur="سپورٹ اور پرائیویسی ای میل:">Support &amp; Privacy Email:</strong> <a href="mailto:mustafajoiya121@gmail.com">mustafajoiya121@gmail.com</a></li>
+        <li><strong data-en="Account Deletion Portal:" data-ur="اکاؤنٹ حذف کرنے کا پورٹل:">Account Deletion Portal:</strong> <a href="https://pak-dairy-a2f89.web.app/account-deletion">https://pak-dairy-a2f89.web.app/account-deletion</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Pak Dairy (com.pakdairy.newapp) • Privacy Policy • Effective November 30, 2026 • Support: <a href="mailto:mustafajoiya121@gmail.com">mustafajoiya121@gmail.com</a>
+  </footer>
+
+  <script>
+    const langEnBtn = document.getElementById('langEnBtn');
+    const langUrBtn = document.getElementById('langUrBtn');
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ur' ? 'rtl' : 'ltr';
+      langEnBtn.classList.toggle('active', lang === 'en');
+      langUrBtn.classList.toggle('active', lang === 'ur');
+      document.querySelectorAll('[data-en]').forEach((el) => {
+        el.textContent = lang === 'ur' && el.dataset.ur ? el.dataset.ur : el.dataset.en;
+      });
+    }
+
+    langEnBtn.addEventListener('click', () => setLang('en'));
+    langUrBtn.addEventListener('click', () => setLang('ur'));
+  </script>
+</body>
+</html>
